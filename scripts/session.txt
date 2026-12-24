@@ -1,0 +1,20 @@
+CONFIG SET maxmemory 20
+SET color red
+SET fruit apple
+SET city seoul
+GET color
+GET fruit
+GET city
+SET note this-value-is-longer-than-the-cap
+INFO memory
+EXPIRE fruit 2
+TTL fruit
+TTL city
+TTL none
+EXPIRE city 60
+SET city busan
+TTL city
+#sleep 2.2
+GET fruit
+KEYS
+exit

@@ -1,0 +1,2 @@
+# Windows에서도 셸 스크립트가 깨지지 않도록 줄바꿈을 LF로 통일한다
+* text=auto eol=lf
